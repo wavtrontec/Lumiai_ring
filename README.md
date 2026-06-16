@@ -310,8 +310,6 @@ All animations are intentionally slow and soft. LUMI is a wellness device — no
 
 ```
 
----
-
 ## Credits
 
 Built by **Wavtron Intern Engineer** as part of an AI + hardware content series.
