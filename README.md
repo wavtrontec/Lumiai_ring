@@ -308,8 +308,6 @@ All animations are intentionally slow and soft. LUMI is a wellness device — no
 - The code handles this automatically — if it still fails, try rephrasing your input
 
 
-```
-
 ## Credits
 
 Built by **Wavtron Intern Engineer** as part of an AI + hardware content series.
@@ -320,7 +318,7 @@ Built by **Wavtron Intern Engineer** as part of an AI + hardware content series.
 - LED Library: Adafruit NeoPixel
 - JSON: ArduinoJson by Benoit Blanchon
 
----
+
 
 ## License
 
